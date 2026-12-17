@@ -1,0 +1,25 @@
+[package]
+name = "bulkren"
+version = "0.1.0"
+edition = "2021"
+authors = ["Minho"]
+description = "Safe batch file renamer with preview, regex and templates, rename-by-editing, EXIF-aware names and undo"
+license = "LicenseRef-Proprietary"
+repository = "https://github.com/Minho-Kr/bulkren"
+publish = false
+
+[dependencies]
+anyhow = "1"
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+clap = { version = "4", features = ["derive"] }
+deunicode = "1"
+glob = "0.3"
+globset = "0.4"
+imagesize = "0.13"
+kamadak-exif = "0.6"
+regex = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tempfile = "3"
+walkdir = "2"
+
