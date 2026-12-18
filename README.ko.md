@@ -100,4 +100,4 @@ $ bulkren docs -g 'Meeting Notes 1.txt' -T 'existing.txt' -y
 
 ## 라이선스
 
-독점 소프트웨어예요. 모든 권리를 보유하고 있어요. 자세한 내용은 LICENSE를 확인하세요.
+[Apache License 2.0](LICENSE-APACHE)과 [MIT 라이선스](LICENSE-MIT) 중 원하는 쪽을 골라 쓸 수 있어요.

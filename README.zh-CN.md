@@ -100,4 +100,4 @@ $ bulkren docs -g 'Meeting Notes 1.txt' -T 'existing.txt' -y
 
 ## 许可证
 
-专有软件，保留所有权利。详见 LICENSE。
+可任选 [Apache License 2.0](LICENSE-APACHE) 或 [MIT License](LICENSE-MIT) 使用。
